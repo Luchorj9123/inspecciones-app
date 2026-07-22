@@ -1,0 +1,34 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function estaAutenticado() {
+      return request.auth != null;
+    }
+
+    function esAdmin() {
+      return estaAutenticado() &&
+        get(/databases/$(database)/documents/usuarios/$(request.auth.uid)).data.rol == 'admin';
+    }
+
+    // Cada usuario puede leer su propio perfil; solo un admin puede cambiar roles.
+    match /usuarios/{uid} {
+      allow read: if estaAutenticado();
+      allow create: if estaAutenticado() && request.auth.uid == uid;
+      allow update: if esAdmin() || (estaAutenticado() && request.auth.uid == uid && request.resource.data.rol == resource.data.rol);
+    }
+
+    // Cualquier usuario autenticado (inspector o admin) del equipo puede crear
+    // y editar inspecciones. Ajusta esto si luego quieres restringir por
+    // inspector asignado.
+    match /inspecciones/{inspId} {
+      allow read, write: if estaAutenticado();
+
+      // Las fotos comprimidas viven aquí (no se usa Firebase Storage, para
+      // evitar el plan de pago Blaze).
+      match /fotos/{fotoId} {
+        allow read, write: if estaAutenticado();
+      }
+    }
+  }
+}

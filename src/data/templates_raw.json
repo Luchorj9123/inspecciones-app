@@ -1,0 +1,2242 @@
+{
+  "ACABADOS_MENOS_50": [
+    {
+      "id": "habitacion-principal",
+      "nombre": "Habitación Principal",
+      "items": [
+        {
+          "id": "habitacion-principal__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta - hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "habitacion-principal__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "habitacion-principal__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "habitacion-principal__guardaescoba-3",
+          "descripcion": "Guardaescoba"
+        },
+        {
+          "id": "habitacion-principal__muros-4",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "habitacion-principal__techos-5",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "habitacion-principal__closet-6",
+          "descripcion": "Closet"
+        },
+        {
+          "id": "habitacion-principal__ventana-con-sello-en-silicona-7",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "habitacion-principal__puerta-ventana-8",
+          "descripcion": "Puerta ventana"
+        },
+        {
+          "id": "habitacion-principal__iluminacion-balas-rocetas-9",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "habitacion-principal__tomacorrientes-10",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "habitacion-principal__interruptores-11",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "bano-principal",
+      "nombre": "Baño Principal",
+      "items": [
+        {
+          "id": "bano-principal__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "bano-principal__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "bano-principal__piso-exterior-ducha-2",
+          "descripcion": "Piso exterior ducha"
+        },
+        {
+          "id": "bano-principal__piso-cabina-ducha-3",
+          "descripcion": "Piso cabina Ducha"
+        },
+        {
+          "id": "bano-principal__rejillas-de-sifas-4",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "bano-principal__muros-cabina-ducha-5",
+          "descripcion": "Muros cabina Ducha"
+        },
+        {
+          "id": "bano-principal__grfiera-ducha-6",
+          "descripcion": "Grfiera Ducha"
+        },
+        {
+          "id": "bano-principal__muros-exterior-cabina-ducha-7",
+          "descripcion": "Muros exterior cabina Ducha"
+        },
+        {
+          "id": "bano-principal__division-de-ducha-8",
+          "descripcion": "Division de Ducha"
+        },
+        {
+          "id": "bano-principal__lavamanos-9",
+          "descripcion": "Lavamanos"
+        },
+        {
+          "id": "bano-principal__griferia-lavamanos-10",
+          "descripcion": "Griferia lavamanos"
+        },
+        {
+          "id": "bano-principal__meson-lavamanos-11",
+          "descripcion": "Meson lavamanos"
+        },
+        {
+          "id": "bano-principal__mueble-inferior-lavamanos-12",
+          "descripcion": "Mueble inferior Lavamanos"
+        },
+        {
+          "id": "bano-principal__sanitario-13",
+          "descripcion": "Sanitario"
+        },
+        {
+          "id": "bano-principal__incrustaciones-14",
+          "descripcion": "Incrustaciones"
+        },
+        {
+          "id": "bano-principal__espejo-15",
+          "descripcion": "Espejo"
+        },
+        {
+          "id": "bano-principal__extractor-16",
+          "descripcion": "Extractor"
+        },
+        {
+          "id": "bano-principal__ventana-con-sello-en-silicona-17",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "bano-principal__caja-registro-valvula-de-agua-18",
+          "descripcion": "Caja registro valvula de agua"
+        },
+        {
+          "id": "bano-principal__techos-19",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "bano-principal__iluminacion-balas-rocetas-20",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "bano-principal__tomacorrientes-gfci-21",
+          "descripcion": "Tomacorrientes GFCI"
+        },
+        {
+          "id": "bano-principal__interruptores-22",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "hall-alcobas",
+      "nombre": "Hall Alcobas",
+      "items": [
+        {
+          "id": "hall-alcobas__piso-0",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "hall-alcobas__guardaescobas-1",
+          "descripcion": "Guardaescobas"
+        },
+        {
+          "id": "hall-alcobas__muros-2",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "hall-alcobas__sensor-de-humo-3",
+          "descripcion": "Sensor de Humo"
+        },
+        {
+          "id": "hall-alcobas__iluminacion-balas-rocetas-4",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "hall-alcobas__interruptor-5",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "hall-alcobas__mueble-6",
+          "descripcion": "Mueble"
+        }
+      ]
+    },
+    {
+      "id": "habitacion-2",
+      "nombre": "Habitación 2",
+      "items": [
+        {
+          "id": "habitacion-2__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "habitacion-2__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "habitacion-2__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "habitacion-2__guardaescoba-3",
+          "descripcion": "Guardaescoba"
+        },
+        {
+          "id": "habitacion-2__muros-4",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "habitacion-2__techos-5",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "habitacion-2__closet-6",
+          "descripcion": "Closet"
+        },
+        {
+          "id": "habitacion-2__ventana-con-sello-en-silicona-7",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "habitacion-2__iluminacion-balas-rocetas-8",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "habitacion-2__tomacorrientes-9",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "habitacion-2__interruptores-10",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "habitacion-3",
+      "nombre": "Habitación 3",
+      "items": [
+        {
+          "id": "habitacion-3__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "habitacion-3__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "habitacion-3__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "habitacion-3__guardaescoba-3",
+          "descripcion": "Guardaescoba"
+        },
+        {
+          "id": "habitacion-3__muros-4",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "habitacion-3__techos-5",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "habitacion-3__closet-6",
+          "descripcion": "Closet"
+        },
+        {
+          "id": "habitacion-3__ventana-con-sello-en-silicona-7",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "habitacion-3__iluminacion-balas-rocetas-8",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "habitacion-3__tomacorrientes-9",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "habitacion-3__interruptores-10",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "bano-social",
+      "nombre": "Baño Social",
+      "items": [
+        {
+          "id": "bano-social__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "bano-social__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "bano-social__piso-exterior-ducha-2",
+          "descripcion": "Piso exterior ducha"
+        },
+        {
+          "id": "bano-social__piso-cabina-ducha-3",
+          "descripcion": "Piso cabina Ducha"
+        },
+        {
+          "id": "bano-social__rejillas-de-sifas-4",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "bano-social__muros-cabina-ducha-5",
+          "descripcion": "Muros cabina Ducha"
+        },
+        {
+          "id": "bano-social__grfiera-ducha-6",
+          "descripcion": "Grfiera Ducha"
+        },
+        {
+          "id": "bano-social__muros-exterior-cabina-ducha-7",
+          "descripcion": "Muros exterior cabina Ducha"
+        },
+        {
+          "id": "bano-social__lavamanos-8",
+          "descripcion": "Lavamanos"
+        },
+        {
+          "id": "bano-social__griferia-lavamanos-9",
+          "descripcion": "Griferia lavamanos"
+        },
+        {
+          "id": "bano-social__mueble-inferior-lavamanos-10",
+          "descripcion": "Mueble inferior Lavamanos"
+        },
+        {
+          "id": "bano-social__sanitario-11",
+          "descripcion": "Sanitario"
+        },
+        {
+          "id": "bano-social__incrustaciones-12",
+          "descripcion": "Incrustaciones"
+        },
+        {
+          "id": "bano-social__espejo-13",
+          "descripcion": "Espejo"
+        },
+        {
+          "id": "bano-social__extractor-14",
+          "descripcion": "Extractor"
+        },
+        {
+          "id": "bano-social__ventana-con-sello-en-silicona-15",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "bano-social__caja-registro-valvula-de-agua-16",
+          "descripcion": "Caja registro valvula de agua"
+        },
+        {
+          "id": "bano-social__techos-17",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "bano-social__iluminacion-balas-rocetas-18",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "bano-social__tomacorrientes-gfci-19",
+          "descripcion": "Tomacorrientes GFCI"
+        },
+        {
+          "id": "bano-social__interruptores-20",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "salon-comedor",
+      "nombre": "Salón Comedor",
+      "items": [
+        {
+          "id": "salon-comedor__piso-0",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "salon-comedor__guardaescoba-1",
+          "descripcion": "Guardaescoba"
+        },
+        {
+          "id": "salon-comedor__muros-2",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "salon-comedor__techos-3",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "salon-comedor__ventana-con-sello-en-silicona-4",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "salon-comedor__iluminacion-balas-rocetas-5",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "salon-comedor__tomacorrientes-6",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "salon-comedor__interruptores-7",
+          "descripcion": "Interruptores"
+        },
+        {
+          "id": "salon-comedor__caja-servicion-tv-internet-8",
+          "descripcion": "Caja servicion tv - internet"
+        },
+        {
+          "id": "salon-comedor__rejilla-de-ventilacion-9",
+          "descripcion": "Rejilla de ventilación"
+        }
+      ]
+    },
+    {
+      "id": "balcon-exterior",
+      "nombre": "Balcón Exterior",
+      "items": [
+        {
+          "id": "balcon-exterior__puerta-ventana-0",
+          "descripcion": "Puerta ventana"
+        },
+        {
+          "id": "balcon-exterior__piso-1",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "balcon-exterior__rejillas-de-sifas-2",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "balcon-exterior__muros-3",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "balcon-exterior__barandas-4",
+          "descripcion": "Barandas"
+        },
+        {
+          "id": "balcon-exterior__vidrios-cerramiento-5",
+          "descripcion": "Vidrios Cerramiento"
+        },
+        {
+          "id": "balcon-exterior__interruptor-6",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "balcon-exterior__iluminacion-balas-rocetas-7",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        }
+      ]
+    },
+    {
+      "id": "zona-de-ropas",
+      "nombre": "Zona de Ropas",
+      "items": [
+        {
+          "id": "zona-de-ropas__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "zona-de-ropas__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "zona-de-ropas__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "zona-de-ropas__rejillas-de-sifas-3",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "zona-de-ropas__muros-4",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "zona-de-ropas__techos-5",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "zona-de-ropas__lavadero-6",
+          "descripcion": "Lavadero"
+        },
+        {
+          "id": "zona-de-ropas__mueble-lavadero-7",
+          "descripcion": "Mueble lavadero"
+        },
+        {
+          "id": "zona-de-ropas__griferia-lavadero-8",
+          "descripcion": "Griferia Lavadero"
+        },
+        {
+          "id": "zona-de-ropas__salpicadero-lavadero-9",
+          "descripcion": "Salpicadero lavadero"
+        },
+        {
+          "id": "zona-de-ropas__puntos-de-instalacion-lavadora-10",
+          "descripcion": "puntos de instalacion lavadora"
+        },
+        {
+          "id": "zona-de-ropas__punto-desag-e-lavadora-11",
+          "descripcion": "Punto Desagüe lavadora"
+        },
+        {
+          "id": "zona-de-ropas__rejilla-de-ventilacion-12",
+          "descripcion": "Rejilla de ventilacion"
+        },
+        {
+          "id": "zona-de-ropas__interruptor-13",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "zona-de-ropas__iluminacion-balas-rocetas-14",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "zona-de-ropas__tomacorriente-15",
+          "descripcion": "Tomacorriente"
+        },
+        {
+          "id": "zona-de-ropas__tablero-electrico-con-circuitos-marcados-16",
+          "descripcion": "Tablero electrico con circuitos marcados"
+        },
+        {
+          "id": "zona-de-ropas__calentador-17",
+          "descripcion": "Calentador"
+        },
+        {
+          "id": "zona-de-ropas__desfogue-calentador-18",
+          "descripcion": "Desfogue calentador"
+        },
+        {
+          "id": "zona-de-ropas__puntos-de-instalacion-calentador-19",
+          "descripcion": "Puntos de instalacion calentador"
+        },
+        {
+          "id": "zona-de-ropas__campana-timbre-20",
+          "descripcion": "Campana timbre"
+        },
+        {
+          "id": "zona-de-ropas__caja-valvula-de-cierre-gas-21",
+          "descripcion": "Caja valvula de cierre gas"
+        },
+        {
+          "id": "zona-de-ropas__caja-valvula-de-cierre-agua-22",
+          "descripcion": "Caja valvula de cierre agua"
+        }
+      ]
+    },
+    {
+      "id": "cocina",
+      "nombre": "Cocina",
+      "items": [
+        {
+          "id": "cocina__piso-con-guardaescoba-0",
+          "descripcion": "Piso con guardaescoba"
+        },
+        {
+          "id": "cocina__rejillas-de-sifas-1",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "cocina__muros-2",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "cocina__techos-3",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "cocina__salpicadero-4",
+          "descripcion": "Salpicadero"
+        },
+        {
+          "id": "cocina__meson-5",
+          "descripcion": "Meson"
+        },
+        {
+          "id": "cocina__meson-isla-6",
+          "descripcion": "Meson Isla"
+        },
+        {
+          "id": "cocina__lavaplatos-7",
+          "descripcion": "Lavaplatos"
+        },
+        {
+          "id": "cocina__griferia-lavaplatos-8",
+          "descripcion": "Griferia lavaplatos"
+        },
+        {
+          "id": "cocina__estufa-9",
+          "descripcion": "Estufa"
+        },
+        {
+          "id": "cocina__horno-10",
+          "descripcion": "Horno"
+        },
+        {
+          "id": "cocina__campana-11",
+          "descripcion": "Campana"
+        },
+        {
+          "id": "cocina__muebles-inferiores-12",
+          "descripcion": "Muebles inferiores"
+        },
+        {
+          "id": "cocina__muebles-superiores-13",
+          "descripcion": "Muebles superiores"
+        },
+        {
+          "id": "cocina__mueble-isla-14",
+          "descripcion": "Mueble isla"
+        },
+        {
+          "id": "cocina__ventana-15",
+          "descripcion": "Ventana"
+        },
+        {
+          "id": "cocina__interruptor-16",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "cocina__iluminacion-balas-rocetas-17",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "cocina__tomacorriente-de-seguridad-18",
+          "descripcion": "Tomacorriente de seguridad"
+        }
+      ]
+    },
+    {
+      "id": "acceso",
+      "nombre": "Acceso",
+      "items": [
+        {
+          "id": "acceso__puerta-con-manija-cerradura-y-llave-0",
+          "descripcion": "Puerta con manija, cerradura y llave"
+        },
+        {
+          "id": "acceso__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "acceso__piso-con-guardaescoba-2",
+          "descripcion": "Piso con guardaescoba"
+        },
+        {
+          "id": "acceso__nomenclatura-3",
+          "descripcion": "Nomenclatura"
+        },
+        {
+          "id": "acceso__interruptor-timbre-4",
+          "descripcion": "Interruptor timbre"
+        },
+        {
+          "id": "acceso__muros-5",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "acceso__techos-6",
+          "descripcion": "Techos"
+        }
+      ]
+    },
+    {
+      "id": "medidores",
+      "nombre": "Medidores",
+      "items": [
+        {
+          "id": "medidores__cajilla-medidor-de-agua-0",
+          "descripcion": "Cajilla medidor de Agua"
+        },
+        {
+          "id": "medidores__cajilla-medidor-de-gas-1",
+          "descripcion": "Cajilla medidor de Gas"
+        },
+        {
+          "id": "medidores__cajilla-medidor-de-luz-2",
+          "descripcion": "Cajilla medidor de Luz"
+        }
+      ]
+    },
+    {
+      "id": "parqueadero",
+      "nombre": "Parqueadero",
+      "items": [
+        {
+          "id": "parqueadero__piso-placa-con-lineas-de-demarcacion-0",
+          "descripcion": "Piso placa con lineas de Demarcacion"
+        },
+        {
+          "id": "parqueadero__nomenclatura-1",
+          "descripcion": "Nomenclatura"
+        },
+        {
+          "id": "parqueadero__topellantas-pintado-2",
+          "descripcion": "Topellantas pintado"
+        },
+        {
+          "id": "parqueadero__techo-3",
+          "descripcion": "Techo"
+        }
+      ]
+    },
+    {
+      "id": "obras-adicionales",
+      "nombre": "Obras Adicionales",
+      "items": [
+        {
+          "id": "obras-adicionales__firma-inspector-0",
+          "descripcion": "Firma Inspector"
+        }
+      ]
+    }
+  ],
+  "ACABADOS_MAS_50": [
+    {
+      "id": "habitacion-principal",
+      "nombre": "Habitación Principal",
+      "items": [
+        {
+          "id": "habitacion-principal__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta - hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "habitacion-principal__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "habitacion-principal__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "habitacion-principal__guardaescoba-3",
+          "descripcion": "Guardaescoba"
+        },
+        {
+          "id": "habitacion-principal__muros-4",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "habitacion-principal__techos-5",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "habitacion-principal__closet-6",
+          "descripcion": "Closet"
+        },
+        {
+          "id": "habitacion-principal__ventana-con-sello-en-silicona-7",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "habitacion-principal__puerta-ventana-8",
+          "descripcion": "Puerta ventana"
+        },
+        {
+          "id": "habitacion-principal__iluminacion-balas-rocetas-9",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "habitacion-principal__tomacorrientes-10",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "habitacion-principal__interruptores-11",
+          "descripcion": "Interruptores"
+        },
+        {
+          "id": "habitacion-principal__citofono-12",
+          "descripcion": "Citofono"
+        }
+      ]
+    },
+    {
+      "id": "vestier",
+      "nombre": "Vestier",
+      "items": [
+        {
+          "id": "vestier__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "vestier__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "vestier__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "vestier__guardaescoba-3",
+          "descripcion": "Guardaescoba"
+        },
+        {
+          "id": "vestier__muros-4",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "vestier__techos-5",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "vestier__cajones-6",
+          "descripcion": "Cajones"
+        },
+        {
+          "id": "vestier__entrepanos-7",
+          "descripcion": "Entrepaños"
+        },
+        {
+          "id": "vestier__iluminacion-balas-rocetas-8",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "vestier__tomacorrientes-9",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "vestier__interruptores-10",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "bano-principal",
+      "nombre": "Baño Principal",
+      "items": [
+        {
+          "id": "bano-principal__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "bano-principal__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "bano-principal__piso-exterior-ducha-2",
+          "descripcion": "Piso exterior ducha"
+        },
+        {
+          "id": "bano-principal__piso-cabina-ducha-3",
+          "descripcion": "Piso cabina Ducha"
+        },
+        {
+          "id": "bano-principal__rejillas-de-sifas-4",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "bano-principal__muros-cabina-ducha-5",
+          "descripcion": "Muros cabina Ducha"
+        },
+        {
+          "id": "bano-principal__grfiera-ducha-6",
+          "descripcion": "Grfiera Ducha"
+        },
+        {
+          "id": "bano-principal__muros-exterior-cabina-ducha-7",
+          "descripcion": "Muros exterior cabina Ducha"
+        },
+        {
+          "id": "bano-principal__division-de-ducha-8",
+          "descripcion": "Division de Ducha"
+        },
+        {
+          "id": "bano-principal__lavamanos-9",
+          "descripcion": "Lavamanos"
+        },
+        {
+          "id": "bano-principal__griferia-lavamanos-10",
+          "descripcion": "Griferia lavamanos"
+        },
+        {
+          "id": "bano-principal__meson-lavamanos-11",
+          "descripcion": "Meson lavamanos"
+        },
+        {
+          "id": "bano-principal__mueble-inferior-lavamanos-12",
+          "descripcion": "Mueble inferior Lavamanos"
+        },
+        {
+          "id": "bano-principal__sanitario-13",
+          "descripcion": "Sanitario"
+        },
+        {
+          "id": "bano-principal__incrustaciones-14",
+          "descripcion": "Incrustaciones"
+        },
+        {
+          "id": "bano-principal__espejo-15",
+          "descripcion": "Espejo"
+        },
+        {
+          "id": "bano-principal__extractor-16",
+          "descripcion": "Extractor"
+        },
+        {
+          "id": "bano-principal__ventana-con-sello-en-silicona-17",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "bano-principal__caja-registro-valvula-de-agua-18",
+          "descripcion": "Caja registro valvula de agua"
+        },
+        {
+          "id": "bano-principal__techos-19",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "bano-principal__iluminacion-balas-rocetas-20",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "bano-principal__tomacorrientes-gfci-21",
+          "descripcion": "Tomacorrientes GFCI"
+        },
+        {
+          "id": "bano-principal__interruptores-22",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "balcon",
+      "nombre": "Balcón",
+      "items": [
+        {
+          "id": "balcon__puerta-ventana-0",
+          "descripcion": "Puerta ventana"
+        },
+        {
+          "id": "balcon__piso-1",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "balcon__rejillas-de-sifas-2",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "balcon__muros-3",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "balcon__barandas-4",
+          "descripcion": "Barandas"
+        },
+        {
+          "id": "balcon__vidrios-cerramiento-5",
+          "descripcion": "Vidrios Cerramiento"
+        },
+        {
+          "id": "balcon__interruptor-6",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "balcon__iluminacion-balas-rocetas-7",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        }
+      ]
+    },
+    {
+      "id": "hall-alcobas",
+      "nombre": "Hall Alcobas",
+      "items": [
+        {
+          "id": "hall-alcobas__piso-0",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "hall-alcobas__guardaescobas-1",
+          "descripcion": "Guardaescobas"
+        },
+        {
+          "id": "hall-alcobas__muros-2",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "hall-alcobas__sensor-de-humo-3",
+          "descripcion": "Sensor de Humo"
+        },
+        {
+          "id": "hall-alcobas__iluminacion-balas-rocetas-4",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "hall-alcobas__interruptor-5",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "hall-alcobas__mueble-6",
+          "descripcion": "Mueble"
+        }
+      ]
+    },
+    {
+      "id": "habitacion-2",
+      "nombre": "Habitación 2",
+      "items": [
+        {
+          "id": "habitacion-2__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "habitacion-2__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "habitacion-2__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "habitacion-2__guardaescoba-3",
+          "descripcion": "Guardaescoba"
+        },
+        {
+          "id": "habitacion-2__muros-4",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "habitacion-2__techos-5",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "habitacion-2__closet-6",
+          "descripcion": "Closet"
+        },
+        {
+          "id": "habitacion-2__ventana-con-sello-en-silicona-7",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "habitacion-2__iluminacion-balas-rocetas-8",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "habitacion-2__tomacorrientes-9",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "habitacion-2__interruptores-10",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "habitacion-3",
+      "nombre": "Habitación 3",
+      "items": [
+        {
+          "id": "habitacion-3__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "habitacion-3__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "habitacion-3__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "habitacion-3__guardaescoba-3",
+          "descripcion": "Guardaescoba"
+        },
+        {
+          "id": "habitacion-3__muros-4",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "habitacion-3__techos-5",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "habitacion-3__closet-6",
+          "descripcion": "Closet"
+        },
+        {
+          "id": "habitacion-3__ventana-con-sello-en-silicona-7",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "habitacion-3__iluminacion-balas-rocetas-8",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "habitacion-3__tomacorrientes-9",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "habitacion-3__interruptores-10",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "bano-social",
+      "nombre": "Baño Social",
+      "items": [
+        {
+          "id": "bano-social__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "bano-social__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "bano-social__piso-exterior-ducha-2",
+          "descripcion": "Piso exterior ducha"
+        },
+        {
+          "id": "bano-social__piso-cabina-ducha-3",
+          "descripcion": "Piso cabina Ducha"
+        },
+        {
+          "id": "bano-social__rejillas-de-sifas-4",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "bano-social__muros-cabina-ducha-5",
+          "descripcion": "Muros cabina Ducha"
+        },
+        {
+          "id": "bano-social__grfiera-ducha-6",
+          "descripcion": "Grfiera Ducha"
+        },
+        {
+          "id": "bano-social__division-de-ducha-7",
+          "descripcion": "Division de Ducha"
+        },
+        {
+          "id": "bano-social__muros-exterior-cabina-ducha-8",
+          "descripcion": "Muros exterior cabina Ducha"
+        },
+        {
+          "id": "bano-social__lavamanos-9",
+          "descripcion": "Lavamanos"
+        },
+        {
+          "id": "bano-social__griferia-lavamanos-10",
+          "descripcion": "Griferia lavamanos"
+        },
+        {
+          "id": "bano-social__mueble-inferior-lavamanos-11",
+          "descripcion": "Mueble inferior Lavamanos"
+        },
+        {
+          "id": "bano-social__sanitario-12",
+          "descripcion": "Sanitario"
+        },
+        {
+          "id": "bano-social__incrustaciones-13",
+          "descripcion": "Incrustaciones"
+        },
+        {
+          "id": "bano-social__espejo-14",
+          "descripcion": "Espejo"
+        },
+        {
+          "id": "bano-social__extractor-15",
+          "descripcion": "Extractor"
+        },
+        {
+          "id": "bano-social__ventana-con-sello-en-silicona-16",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "bano-social__caja-registro-valvula-de-agua-17",
+          "descripcion": "Caja registro valvula de agua"
+        },
+        {
+          "id": "bano-social__techos-18",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "bano-social__iluminacion-balas-rocetas-19",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "bano-social__tomacorrientes-gfci-20",
+          "descripcion": "Tomacorrientes GFCI"
+        },
+        {
+          "id": "bano-social__interruptores-21",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "salon-comedor",
+      "nombre": "Salón Comedor",
+      "items": [
+        {
+          "id": "salon-comedor__piso-0",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "salon-comedor__guardaescoba-1",
+          "descripcion": "Guardaescoba"
+        },
+        {
+          "id": "salon-comedor__muros-2",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "salon-comedor__techos-3",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "salon-comedor__ventana-con-sello-en-silicona-4",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "salon-comedor__iluminacion-balas-rocetas-5",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "salon-comedor__tomacorrientes-6",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "salon-comedor__interruptores-7",
+          "descripcion": "Interruptores"
+        },
+        {
+          "id": "salon-comedor__caja-servicion-tv-internet-8",
+          "descripcion": "Caja servicion tv - internet"
+        },
+        {
+          "id": "salon-comedor__rejilla-de-ventilacion-9",
+          "descripcion": "Rejilla de ventilación"
+        }
+      ]
+    },
+    {
+      "id": "balcon-exterior",
+      "nombre": "Balcón Exterior",
+      "items": [
+        {
+          "id": "balcon-exterior__puerta-ventana-0",
+          "descripcion": "Puerta ventana"
+        },
+        {
+          "id": "balcon-exterior__piso-1",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "balcon-exterior__rejillas-de-sifas-2",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "balcon-exterior__muros-3",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "balcon-exterior__barandas-4",
+          "descripcion": "Barandas"
+        },
+        {
+          "id": "balcon-exterior__vidrios-cerramiento-5",
+          "descripcion": "Vidrios Cerramiento"
+        },
+        {
+          "id": "balcon-exterior__interruptor-6",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "balcon-exterior__iluminacion-balas-rocetas-7",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        }
+      ]
+    },
+    {
+      "id": "zona-de-ropas",
+      "nombre": "Zona de Ropas",
+      "items": [
+        {
+          "id": "zona-de-ropas__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "zona-de-ropas__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "zona-de-ropas__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "zona-de-ropas__rejillas-de-sifas-3",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "zona-de-ropas__muros-4",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "zona-de-ropas__techos-5",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "zona-de-ropas__lavadero-6",
+          "descripcion": "Lavadero"
+        },
+        {
+          "id": "zona-de-ropas__mueble-lavadero-7",
+          "descripcion": "Mueble lavadero"
+        },
+        {
+          "id": "zona-de-ropas__griferia-lavadero-8",
+          "descripcion": "Griferia Lavadero"
+        },
+        {
+          "id": "zona-de-ropas__salpicadero-lavadero-9",
+          "descripcion": "Salpicadero lavadero"
+        },
+        {
+          "id": "zona-de-ropas__puntos-de-instalacion-lavadora-10",
+          "descripcion": "puntos de instalacion lavadora"
+        },
+        {
+          "id": "zona-de-ropas__punto-desag-e-lavadora-11",
+          "descripcion": "Punto Desagüe lavadora"
+        },
+        {
+          "id": "zona-de-ropas__rejilla-de-ventilacion-12",
+          "descripcion": "Rejilla de ventilacion"
+        },
+        {
+          "id": "zona-de-ropas__interruptor-13",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "zona-de-ropas__iluminacion-balas-rocetas-14",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "zona-de-ropas__tomacorriente-15",
+          "descripcion": "Tomacorriente"
+        },
+        {
+          "id": "zona-de-ropas__tablero-electrico-con-circuitos-marcados-16",
+          "descripcion": "Tablero electrico con circuitos marcados"
+        },
+        {
+          "id": "zona-de-ropas__calentador-17",
+          "descripcion": "Calentador"
+        },
+        {
+          "id": "zona-de-ropas__desfogue-calentador-18",
+          "descripcion": "Desfogue calentador"
+        },
+        {
+          "id": "zona-de-ropas__puntos-de-instalacion-calentador-19",
+          "descripcion": "Puntos de instalacion calentador"
+        },
+        {
+          "id": "zona-de-ropas__campana-timbre-20",
+          "descripcion": "Campana timbre"
+        },
+        {
+          "id": "zona-de-ropas__caja-valvula-de-cierre-gas-21",
+          "descripcion": "Caja valvula de cierre gas"
+        },
+        {
+          "id": "zona-de-ropas__caja-valvula-de-cierre-agua-22",
+          "descripcion": "Caja valvula de cierre agua"
+        }
+      ]
+    },
+    {
+      "id": "cocina",
+      "nombre": "Cocina",
+      "items": [
+        {
+          "id": "cocina__piso-con-guardaescoba-0",
+          "descripcion": "Piso con guardaescoba"
+        },
+        {
+          "id": "cocina__rejillas-de-sifas-1",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "cocina__muros-2",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "cocina__techos-3",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "cocina__salpicadero-4",
+          "descripcion": "Salpicadero"
+        },
+        {
+          "id": "cocina__meson-5",
+          "descripcion": "Meson"
+        },
+        {
+          "id": "cocina__meson-isla-6",
+          "descripcion": "Meson Isla"
+        },
+        {
+          "id": "cocina__lavaplatos-7",
+          "descripcion": "Lavaplatos"
+        },
+        {
+          "id": "cocina__griferia-lavaplatos-8",
+          "descripcion": "Griferia lavaplatos"
+        },
+        {
+          "id": "cocina__estufa-9",
+          "descripcion": "Estufa"
+        },
+        {
+          "id": "cocina__horno-10",
+          "descripcion": "Horno"
+        },
+        {
+          "id": "cocina__campana-11",
+          "descripcion": "Campana"
+        },
+        {
+          "id": "cocina__muebles-inferiores-12",
+          "descripcion": "Muebles inferiores"
+        },
+        {
+          "id": "cocina__muebles-superiores-13",
+          "descripcion": "Muebles superiores"
+        },
+        {
+          "id": "cocina__mueble-isla-14",
+          "descripcion": "Mueble isla"
+        },
+        {
+          "id": "cocina__ventana-15",
+          "descripcion": "Ventana"
+        },
+        {
+          "id": "cocina__interruptor-16",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "cocina__iluminacion-balas-rocetas-17",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "cocina__tomacorriente-de-seguridad-18",
+          "descripcion": "Tomacorriente de seguridad"
+        }
+      ]
+    },
+    {
+      "id": "estudio",
+      "nombre": "Estudio",
+      "items": [
+        {
+          "id": "estudio__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "estudio__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "estudio__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "estudio__guardaescoba-3",
+          "descripcion": "Guardaescoba"
+        },
+        {
+          "id": "estudio__muros-4",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "estudio__techos-5",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "estudio__closet-6",
+          "descripcion": "Closet"
+        },
+        {
+          "id": "estudio__ventana-con-sello-en-silicona-7",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "estudio__iluminacion-balas-rocetas-8",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "estudio__tomacorrientes-9",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "estudio__interruptores-10",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "acceso",
+      "nombre": "Acceso",
+      "items": [
+        {
+          "id": "acceso__puerta-con-manija-cerradura-y-llave-0",
+          "descripcion": "Puerta con manija, cerradura y llave"
+        },
+        {
+          "id": "acceso__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "acceso__piso-con-guardaescoba-2",
+          "descripcion": "Piso con guardaescoba"
+        },
+        {
+          "id": "acceso__nomenclatura-3",
+          "descripcion": "Nomenclatura"
+        },
+        {
+          "id": "acceso__interruptor-timbre-4",
+          "descripcion": "Interruptor timbre"
+        },
+        {
+          "id": "acceso__muros-5",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "acceso__techos-6",
+          "descripcion": "Techos"
+        }
+      ]
+    },
+    {
+      "id": "medidores",
+      "nombre": "Medidores",
+      "items": [
+        {
+          "id": "medidores__cajilla-medidor-de-agua-0",
+          "descripcion": "Cajilla medidor de Agua"
+        },
+        {
+          "id": "medidores__cajilla-medidor-de-gas-1",
+          "descripcion": "Cajilla medidor de Gas"
+        },
+        {
+          "id": "medidores__cajilla-medidor-de-luz-2",
+          "descripcion": "Cajilla medidor de Luz"
+        }
+      ]
+    },
+    {
+      "id": "parqueadero",
+      "nombre": "Parqueadero",
+      "items": [
+        {
+          "id": "parqueadero__piso-placa-con-lineas-de-demarcacion-0",
+          "descripcion": "Piso placa con lineas de Demarcacion"
+        },
+        {
+          "id": "parqueadero__nomenclatura-1",
+          "descripcion": "Nomenclatura"
+        },
+        {
+          "id": "parqueadero__topellantas-pintado-2",
+          "descripcion": "Topellantas pintado"
+        },
+        {
+          "id": "parqueadero__techo-3",
+          "descripcion": "Techo"
+        }
+      ]
+    },
+    {
+      "id": "deposito",
+      "nombre": "Deposito",
+      "items": [
+        {
+          "id": "deposito__puerta-con-manija-cerradura-y-llave-0",
+          "descripcion": "Puerta con manija, cerradura y llave"
+        },
+        {
+          "id": "deposito__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "deposito__piso-con-guardaescoba-2",
+          "descripcion": "Piso con guardaescoba"
+        },
+        {
+          "id": "deposito__nomenclatura-3",
+          "descripcion": "Nomenclatura"
+        },
+        {
+          "id": "deposito__interruptor-4",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "deposito__muros-5",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "deposito__techos-6",
+          "descripcion": "Techos"
+        }
+      ]
+    },
+    {
+      "id": "obras-adicionales",
+      "nombre": "Obras Adicionales",
+      "items": [
+        {
+          "id": "obras-adicionales__firma-inspector-0",
+          "descripcion": "Firma Inspector"
+        }
+      ]
+    }
+  ],
+  "VIS_OBRA_GRIS": [
+    {
+      "id": "habitacion-principal",
+      "nombre": "Habitación Principal",
+      "items": [
+        {
+          "id": "habitacion-principal__piso-0",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "habitacion-principal__muros-1",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "habitacion-principal__techos-2",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "habitacion-principal__ventana-con-sello-en-silicona-3",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "habitacion-principal__iluminacion-balas-rocetas-4",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "habitacion-principal__tomacorrientes-5",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "habitacion-principal__interruptores-6",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "bano-principal",
+      "nombre": "Baño Principal",
+      "items": [
+        {
+          "id": "bano-principal__techos-0",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "bano-principal__tuberia-techo-descolgada-1",
+          "descripcion": "tuberia techo descolgada"
+        },
+        {
+          "id": "bano-principal__muro-cabina-ducha-2",
+          "descripcion": "muro cabina ducha"
+        },
+        {
+          "id": "bano-principal__muros-exteriores-3",
+          "descripcion": "muros exteriores"
+        },
+        {
+          "id": "bano-principal__piso-4",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "bano-principal__puntos-de-desague-5",
+          "descripcion": "puntos de desague"
+        },
+        {
+          "id": "bano-principal__puntos-de-suministro-6",
+          "descripcion": "puntos de suministro"
+        },
+        {
+          "id": "bano-principal__ventana-con-sello-en-silicona-7",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "bano-principal__rejilla-de-ventilacion-8",
+          "descripcion": "Rejilla de ventilación"
+        },
+        {
+          "id": "bano-principal__iluminacion-balas-rocetas-9",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "bano-principal__tomacorrientes-gfci-10",
+          "descripcion": "Tomacorrientes GFCI"
+        },
+        {
+          "id": "bano-principal__interruptores-11",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "habitacion-2",
+      "nombre": "Habitación 2",
+      "items": [
+        {
+          "id": "habitacion-2__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "habitacion-2__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "habitacion-2__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "habitacion-2__muros-3",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "habitacion-2__techos-4",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "habitacion-2__ventana-con-sello-en-silicona-5",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "habitacion-2__iluminacion-balas-rocetas-6",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "habitacion-2__tomacorrientes-7",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "habitacion-2__interruptores-8",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "habitacion-3-disponible",
+      "nombre": "Habitación 3 / disponible",
+      "items": [
+        {
+          "id": "habitacion-3-disponible__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "habitacion-3-disponible__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "habitacion-3-disponible__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "habitacion-3-disponible__muros-3",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "habitacion-3-disponible__techos-4",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "habitacion-3-disponible__ventana-con-sello-en-silicona-5",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "habitacion-3-disponible__iluminacion-balas-rocetas-6",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "habitacion-3-disponible__tomacorrientes-7",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "habitacion-3-disponible__interruptores-8",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "hall-alcobas",
+      "nombre": "Hall Alcobas",
+      "items": [
+        {
+          "id": "hall-alcobas__piso-0",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "hall-alcobas__muros-1",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "hall-alcobas__iluminacion-balas-rocetas-2",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "hall-alcobas__interruptor-3",
+          "descripcion": "Interruptor"
+        }
+      ]
+    },
+    {
+      "id": "bano-social",
+      "nombre": "Baño Social",
+      "items": [
+        {
+          "id": "bano-social__puerta-hoja-de-puerta-con-cerradura-0",
+          "descripcion": "Puerta hoja de puerta con cerradura"
+        },
+        {
+          "id": "bano-social__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "bano-social__piso-exterior-ducha-2",
+          "descripcion": "Piso exterior ducha"
+        },
+        {
+          "id": "bano-social__piso-cabina-ducha-3",
+          "descripcion": "Piso cabina Ducha"
+        },
+        {
+          "id": "bano-social__rejillas-de-sifas-4",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "bano-social__muros-cabina-ducha-5",
+          "descripcion": "Muros cabina Ducha"
+        },
+        {
+          "id": "bano-social__muros-exterior-ducha-6",
+          "descripcion": "Muros exterior Ducha"
+        },
+        {
+          "id": "bano-social__grfieria-ducha-7",
+          "descripcion": "Grfieria Ducha"
+        },
+        {
+          "id": "bano-social__muros-exterior-cabina-ducha-8",
+          "descripcion": "Muros exterior cabina Ducha"
+        },
+        {
+          "id": "bano-social__lavamanos-9",
+          "descripcion": "Lavamanos"
+        },
+        {
+          "id": "bano-social__griferia-lavamanos-10",
+          "descripcion": "Griferia lavamanos"
+        },
+        {
+          "id": "bano-social__sanitario-11",
+          "descripcion": "Sanitario"
+        },
+        {
+          "id": "bano-social__incrustaciones-12",
+          "descripcion": "Incrustaciones"
+        },
+        {
+          "id": "bano-social__espejo-13",
+          "descripcion": "Espejo"
+        },
+        {
+          "id": "bano-social__extractor-14",
+          "descripcion": "Extractor"
+        },
+        {
+          "id": "bano-social__ventana-con-sello-en-silicona-15",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "bano-social__caja-registro-valvula-de-agua-16",
+          "descripcion": "Caja registro valvula de agua"
+        },
+        {
+          "id": "bano-social__techos-17",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "bano-social__tuberia-descolgada-18",
+          "descripcion": "Tuberia descolgada"
+        },
+        {
+          "id": "bano-social__iluminacion-balas-rocetas-19",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "bano-social__tomacorrientes-gfci-20",
+          "descripcion": "Tomacorrientes GFCI"
+        },
+        {
+          "id": "bano-social__interruptores-21",
+          "descripcion": "Interruptores"
+        }
+      ]
+    },
+    {
+      "id": "salon-comedor",
+      "nombre": "Salón Comedor",
+      "items": [
+        {
+          "id": "salon-comedor__piso-0",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "salon-comedor__muros-1",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "salon-comedor__techos-2",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "salon-comedor__ventana-con-sello-en-silicona-3",
+          "descripcion": "Ventana - con Sello en silicona"
+        },
+        {
+          "id": "salon-comedor__iluminacion-balas-rocetas-4",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "salon-comedor__tomacorrientes-5",
+          "descripcion": "Tomacorrientes"
+        },
+        {
+          "id": "salon-comedor__interruptores-6",
+          "descripcion": "Interruptores"
+        },
+        {
+          "id": "salon-comedor__caja-servicios-tv-internet-7",
+          "descripcion": "Caja servicios tv - internet"
+        },
+        {
+          "id": "salon-comedor__rejilla-de-ventilacion-8",
+          "descripcion": "Rejilla de ventilación"
+        }
+      ]
+    },
+    {
+      "id": "balcon",
+      "nombre": "Balcón",
+      "items": [
+        {
+          "id": "balcon__puerta-ventana-0",
+          "descripcion": "Puerta ventana"
+        },
+        {
+          "id": "balcon__piso-1",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "balcon__rejillas-de-sifas-2",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "balcon__muros-3",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "balcon__barandas-4",
+          "descripcion": "Barandas"
+        },
+        {
+          "id": "balcon__vidrios-cerramiento-5",
+          "descripcion": "Vidrios Cerramiento"
+        },
+        {
+          "id": "balcon__interruptor-6",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "balcon__iluminacion-balas-rocetas-7",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        }
+      ]
+    },
+    {
+      "id": "zona-de-ropas",
+      "nombre": "Zona de Ropas",
+      "items": [
+        {
+          "id": "zona-de-ropas__piso-0",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "zona-de-ropas__rejillas-de-sifas-1",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "zona-de-ropas__muros-2",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "zona-de-ropas__techos-3",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "zona-de-ropas__lavadero-4",
+          "descripcion": "Lavadero"
+        },
+        {
+          "id": "zona-de-ropas__griferia-lavadero-5",
+          "descripcion": "Griferia Lavadero"
+        },
+        {
+          "id": "zona-de-ropas__salpicadero-lavadero-6",
+          "descripcion": "Salpicadero lavadero"
+        },
+        {
+          "id": "zona-de-ropas__puntos-de-instalacion-lavadora-7",
+          "descripcion": "puntos de instalacion lavadora"
+        },
+        {
+          "id": "zona-de-ropas__punto-desag-e-lavadora-8",
+          "descripcion": "Punto Desagüe lavadora"
+        },
+        {
+          "id": "zona-de-ropas__rejilla-de-ventilacion-9",
+          "descripcion": "Rejilla de ventilacion"
+        },
+        {
+          "id": "zona-de-ropas__interruptor-10",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "zona-de-ropas__iluminacion-balas-rocetas-11",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "zona-de-ropas__tomacorriente-12",
+          "descripcion": "Tomacorriente"
+        },
+        {
+          "id": "zona-de-ropas__tuberia-descolgada-13",
+          "descripcion": "Tuberia Descolgada"
+        },
+        {
+          "id": "zona-de-ropas__tablero-electrico-con-circuitos-marcados-14",
+          "descripcion": "Tablero electrico con circuitos marcados"
+        },
+        {
+          "id": "zona-de-ropas__puntos-de-instalacion-calentador-15",
+          "descripcion": "Puntos de instalacion calentador"
+        },
+        {
+          "id": "zona-de-ropas__campana-timbre-16",
+          "descripcion": "Campana timbre"
+        },
+        {
+          "id": "zona-de-ropas__caja-valvula-de-cierre-gas-17",
+          "descripcion": "Caja valvula de cierre gas"
+        },
+        {
+          "id": "zona-de-ropas__caja-valvula-de-cierre-agua-18",
+          "descripcion": "Caja valvula de cierre agua"
+        },
+        {
+          "id": "zona-de-ropas__caja-paw-19",
+          "descripcion": "caja PAW"
+        }
+      ]
+    },
+    {
+      "id": "cocina",
+      "nombre": "Cocina",
+      "items": [
+        {
+          "id": "cocina__puerta-hoja-de-puerta-con-cerradura-y-llave-0",
+          "descripcion": "Puerta hoja de puerta con cerradura y llave"
+        },
+        {
+          "id": "cocina__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "cocina__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "cocina__rejillas-de-sifas-3",
+          "descripcion": "Rejillas de Sifas"
+        },
+        {
+          "id": "cocina__muros-4",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "cocina__techos-5",
+          "descripcion": "Techos"
+        },
+        {
+          "id": "cocina__salpicadero-6",
+          "descripcion": "Salpicadero"
+        },
+        {
+          "id": "cocina__meson-7",
+          "descripcion": "Meson"
+        },
+        {
+          "id": "cocina__lavaplatos-8",
+          "descripcion": "Lavaplatos"
+        },
+        {
+          "id": "cocina__griferia-lavaplatos-9",
+          "descripcion": "Griferia lavaplatos"
+        },
+        {
+          "id": "cocina__estufa-10",
+          "descripcion": "Estufa"
+        },
+        {
+          "id": "cocina__muebles-inferiores-11",
+          "descripcion": "Muebles inferiores"
+        },
+        {
+          "id": "cocina__ventana-12",
+          "descripcion": "Ventana"
+        },
+        {
+          "id": "cocina__interruptor-13",
+          "descripcion": "Interruptor"
+        },
+        {
+          "id": "cocina__iluminacion-balas-rocetas-14",
+          "descripcion": "Iluminacion - Balas - rocetas"
+        },
+        {
+          "id": "cocina__tomacorriente-de-seguridad-15",
+          "descripcion": "Tomacorriente de seguridad"
+        },
+        {
+          "id": "cocina__instalacion-de-gas-16",
+          "descripcion": "Instalacion de Gas"
+        }
+      ]
+    },
+    {
+      "id": "acceso",
+      "nombre": "Acceso",
+      "items": [
+        {
+          "id": "acceso__puerta-con-manija-cerradura-y-llave-0",
+          "descripcion": "Puerta con manija, cerradura y llave"
+        },
+        {
+          "id": "acceso__marco-de-puerta-con-bisagras-1",
+          "descripcion": "Marco de puerta con Bisagras"
+        },
+        {
+          "id": "acceso__piso-2",
+          "descripcion": "Piso"
+        },
+        {
+          "id": "acceso__nomenclatura-3",
+          "descripcion": "Nomenclatura"
+        },
+        {
+          "id": "acceso__interruptor-timbre-4",
+          "descripcion": "Interruptor timbre"
+        },
+        {
+          "id": "acceso__muros-5",
+          "descripcion": "Muros"
+        },
+        {
+          "id": "acceso__techos-6",
+          "descripcion": "Techos"
+        }
+      ]
+    },
+    {
+      "id": "medidores",
+      "nombre": "Medidores",
+      "items": [
+        {
+          "id": "medidores__cajilla-medidor-de-agua-0",
+          "descripcion": "Cajilla medidor de Agua"
+        },
+        {
+          "id": "medidores__cajilla-medidor-de-gas-1",
+          "descripcion": "Cajilla medidor de Gas"
+        },
+        {
+          "id": "medidores__cajilla-medidor-de-luz-2",
+          "descripcion": "Cajilla medidor de Luz"
+        }
+      ]
+    },
+    {
+      "id": "parqueadero",
+      "nombre": "Parqueadero",
+      "items": [
+        {
+          "id": "parqueadero__piso-placa-con-lineas-de-demarcacion-0",
+          "descripcion": "Piso placa con lineas de Demarcacion"
+        },
+        {
+          "id": "parqueadero__nomenclatura-1",
+          "descripcion": "Nomenclatura"
+        },
+        {
+          "id": "parqueadero__topellantas-pintado-2",
+          "descripcion": "Topellantas pintado"
+        },
+        {
+          "id": "parqueadero__techo-3",
+          "descripcion": "Techo"
+        },
+        {
+          "id": "parqueadero__firma-inspector-4",
+          "descripcion": "Firma Inspector"
+        }
+      ]
+    }
+  ]
+}
